@@ -1,0 +1,5 @@
+true,precision,recall,f1,support,pred_RUN,pred_SHAKE,pred_STILL,pred_WALK
+RUN,1.000,1.000,1.000,52,52,0,0,0
+SHAKE,1.000,1.000,1.000,44,0,44,0,0
+STILL,1.000,1.000,1.000,44,0,0,44,0
+WALK,1.000,1.000,1.000,52,0,0,0,52

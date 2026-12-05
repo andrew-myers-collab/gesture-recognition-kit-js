@@ -1,0 +1,17 @@
+true\pred        RUN   SHAKE   STILL    WALK   total
+RUN               52       0       0       0      52
+SHAKE              0      44       0       0      44
+STILL              0       0      44       0      44
+WALK               0       0       0      52      52
+total             52      44      44      52     192
+
+RUN     prec 1.000  rec 1.000  f1 1.000  support 52
+SHAKE   prec 1.000  rec 1.000  f1 1.000  support 44
+STILL   prec 1.000  rec 1.000  f1 1.000  support 44
+WALK    prec 1.000  rec 1.000  f1 1.000  support 52
+
+accuracy 1.000  macro-F1 1.000  kappa 1.000  windows 192
+macro-F1 averaged over 4 of 4 classes
+
+findings
+26 info note(s) (WIN001/WIN002); run the check command to list them

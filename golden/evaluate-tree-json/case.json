@@ -1,0 +1,15 @@
+{
+ "argv": [
+  "evaluate",
+  "--traces",
+  "samples/traces",
+  "--model",
+  "tree",
+  "--test-subjects",
+  "S05,S06",
+  "--format",
+  "json"
+ ],
+ "exit": 0,
+ "expected": "expected.json"
+}

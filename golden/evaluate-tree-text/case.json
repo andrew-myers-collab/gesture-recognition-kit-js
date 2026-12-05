@@ -1,0 +1,13 @@
+{
+ "argv": [
+  "evaluate",
+  "--traces",
+  "samples/traces",
+  "--model",
+  "tree",
+  "--test-subjects",
+  "S05,S06"
+ ],
+ "exit": 0,
+ "expected": "expected.txt"
+}

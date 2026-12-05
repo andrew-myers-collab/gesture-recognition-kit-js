@@ -1,0 +1,74 @@
+[
+  {
+    "code": "TRC001",
+    "severity": "error",
+    "trace": "DEFECT-T001",
+    "message": "t_s not strictly rising at row 102 (1 time(s))"
+  },
+  {
+    "code": "TRC002",
+    "severity": "warning",
+    "trace": "DEFECT-T001",
+    "message": "2 time step(s) off nominal 0.0200 s; largest 0.040 s"
+  },
+  {
+    "code": "TRC002",
+    "severity": "warning",
+    "trace": "DEFECT-T002",
+    "message": "1 time step(s) off nominal 0.0200 s; largest 0.520 s"
+  },
+  {
+    "code": "TRC003",
+    "severity": "error",
+    "trace": "DEFECT-T003",
+    "message": "1 bad value(s); first at row 51 column ay"
+  },
+  {
+    "code": "TRC004",
+    "severity": "warning",
+    "trace": "DEFECT-T004",
+    "message": "1 saturated run(s) at |a| >= 16 g"
+  },
+  {
+    "code": "TRC005",
+    "severity": "error",
+    "trace": "DEFECT-T005",
+    "message": "unknown label(s): 'JOG'"
+  },
+  {
+    "code": "TRC006",
+    "severity": "error",
+    "trace": "DEFECT-T006",
+    "message": "more than one subject: S01, S02"
+  },
+  {
+    "code": "WIN002",
+    "severity": "info",
+    "trace": "DEFECT-T001",
+    "message": "8 tail sample(s) dropped"
+  },
+  {
+    "code": "WIN002",
+    "severity": "info",
+    "trace": "DEFECT-T002",
+    "message": "8 tail sample(s) dropped"
+  },
+  {
+    "code": "WIN002",
+    "severity": "info",
+    "trace": "DEFECT-T003",
+    "message": "7 tail sample(s) dropped"
+  },
+  {
+    "code": "WIN002",
+    "severity": "info",
+    "trace": "DEFECT-T004",
+    "message": "8 tail sample(s) dropped"
+  },
+  {
+    "code": "WIN002",
+    "severity": "info",
+    "trace": "DEFECT-T006",
+    "message": "8 tail sample(s) dropped"
+  }
+]

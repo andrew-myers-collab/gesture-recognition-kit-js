@@ -1,0 +1,15 @@
+{
+ "argv": [
+  "evaluate",
+  "--traces",
+  "samples/traces",
+  "--model",
+  "knn",
+  "--test-subjects",
+  "S05,S06",
+  "--format",
+  "csv"
+ ],
+ "exit": 0,
+ "expected": "expected.csv"
+}

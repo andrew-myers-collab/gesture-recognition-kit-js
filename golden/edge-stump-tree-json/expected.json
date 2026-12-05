@@ -1,0 +1,218 @@
+{
+  "labels": [
+    "RUN",
+    "SHAKE",
+    "STILL",
+    "WALK"
+  ],
+  "cm": {
+    "RUN": {
+      "RUN": 128,
+      "SHAKE": 0,
+      "STILL": 0,
+      "WALK": 0
+    },
+    "SHAKE": {
+      "RUN": 92,
+      "SHAKE": 0,
+      "STILL": 0,
+      "WALK": 0
+    },
+    "STILL": {
+      "RUN": 0,
+      "SHAKE": 0,
+      "STILL": 92,
+      "WALK": 0
+    },
+    "WALK": {
+      "RUN": 128,
+      "SHAKE": 0,
+      "STILL": 0,
+      "WALK": 0
+    }
+  },
+  "per_class": {
+    "RUN": {
+      "precision": 0.367816091954023,
+      "recall": 1.0,
+      "f1": 0.5378151260504201,
+      "support": 128
+    },
+    "SHAKE": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "support": 92
+    },
+    "STILL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 92
+    },
+    "WALK": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "support": 128
+    }
+  },
+  "accuracy": 0.5,
+  "macro_f1": 0.76890756302521,
+  "macro_n": 2,
+  "classes": 4,
+  "kappa": 0.3114828724251736,
+  "n": 440,
+  "findings": [
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T001",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T002",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T003",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T004",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T005",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T006",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T007",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T008",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T009",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T010",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T011",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T012",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T013",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T014",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T015",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T016",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T017",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T018",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T019",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T020",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T021",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T022",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T023",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN002",
+      "severity": "info",
+      "trace": "DEMO-T024",
+      "message": "12 tail sample(s) dropped"
+    },
+    {
+      "code": "WIN001",
+      "severity": "info",
+      "trace": "DEMO-T025",
+      "message": "2 window(s) dropped for purity < 0.8"
+    }
+  ]
+}

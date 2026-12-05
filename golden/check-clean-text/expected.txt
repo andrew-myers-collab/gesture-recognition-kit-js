@@ -1,0 +1,26 @@
+WIN002 info DEMO-T001: 28 tail sample(s) dropped
+WIN002 info DEMO-T002: 28 tail sample(s) dropped
+WIN002 info DEMO-T003: 28 tail sample(s) dropped
+WIN002 info DEMO-T004: 28 tail sample(s) dropped
+WIN002 info DEMO-T005: 28 tail sample(s) dropped
+WIN002 info DEMO-T006: 28 tail sample(s) dropped
+WIN002 info DEMO-T007: 28 tail sample(s) dropped
+WIN002 info DEMO-T008: 28 tail sample(s) dropped
+WIN002 info DEMO-T009: 28 tail sample(s) dropped
+WIN002 info DEMO-T010: 28 tail sample(s) dropped
+WIN002 info DEMO-T011: 28 tail sample(s) dropped
+WIN002 info DEMO-T012: 28 tail sample(s) dropped
+WIN002 info DEMO-T013: 28 tail sample(s) dropped
+WIN002 info DEMO-T014: 28 tail sample(s) dropped
+WIN002 info DEMO-T015: 28 tail sample(s) dropped
+WIN002 info DEMO-T016: 28 tail sample(s) dropped
+WIN002 info DEMO-T017: 28 tail sample(s) dropped
+WIN002 info DEMO-T018: 28 tail sample(s) dropped
+WIN002 info DEMO-T019: 28 tail sample(s) dropped
+WIN002 info DEMO-T020: 28 tail sample(s) dropped
+WIN002 info DEMO-T021: 28 tail sample(s) dropped
+WIN002 info DEMO-T022: 28 tail sample(s) dropped
+WIN002 info DEMO-T023: 28 tail sample(s) dropped
+WIN002 info DEMO-T024: 28 tail sample(s) dropped
+WIN001 info DEMO-T025: 1 window(s) dropped for purity < 0.8
+WIN002 info DEMO-T025: 48 tail sample(s) dropped

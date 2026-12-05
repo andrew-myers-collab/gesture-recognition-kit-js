@@ -1,0 +1,11 @@
+{
+ "argv": [
+  "check",
+  "--traces",
+  "samples/defects/traces",
+  "--format",
+  "json"
+ ],
+ "exit": 1,
+ "expected": "expected.json"
+}

@@ -1,0 +1,9 @@
+{
+ "argv": [
+  "check",
+  "--traces",
+  "samples/defects/traces"
+ ],
+ "exit": 1,
+ "expected": "expected.txt"
+}

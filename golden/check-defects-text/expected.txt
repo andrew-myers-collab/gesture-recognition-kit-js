@@ -1,0 +1,12 @@
+TRC001 error DEFECT-T001: t_s not strictly rising at row 102 (1 time(s))
+TRC002 warning DEFECT-T001: 2 time step(s) off nominal 0.0200 s; largest 0.040 s
+TRC002 warning DEFECT-T002: 1 time step(s) off nominal 0.0200 s; largest 0.520 s
+TRC003 error DEFECT-T003: 1 bad value(s); first at row 51 column ay
+TRC004 warning DEFECT-T004: 1 saturated run(s) at |a| >= 16 g
+TRC005 error DEFECT-T005: unknown label(s): 'JOG'
+TRC006 error DEFECT-T006: more than one subject: S01, S02
+WIN002 info DEFECT-T001: 8 tail sample(s) dropped
+WIN002 info DEFECT-T002: 8 tail sample(s) dropped
+WIN002 info DEFECT-T003: 7 tail sample(s) dropped
+WIN002 info DEFECT-T004: 8 tail sample(s) dropped
+WIN002 info DEFECT-T006: 8 tail sample(s) dropped

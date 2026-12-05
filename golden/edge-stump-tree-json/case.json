@@ -1,0 +1,21 @@
+{
+ "argv": [
+  "evaluate",
+  "--traces",
+  "samples/traces",
+  "--model",
+  "tree",
+  "--test-subjects",
+  "S06",
+  "--max-depth",
+  "1",
+  "--window",
+  "32",
+  "--hop",
+  "16",
+  "--format",
+  "json"
+ ],
+ "exit": 0,
+ "expected": "expected.json"
+}

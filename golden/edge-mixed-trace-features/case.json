@@ -1,0 +1,9 @@
+{
+ "argv": [
+  "features",
+  "--traces",
+  "samples/traces/DEMO-T025.csv"
+ ],
+ "exit": 0,
+ "expected": "expected.csv"
+}

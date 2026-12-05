@@ -1,0 +1,13 @@
+{
+ "model": "tree",
+ "train_subjects": "S01,S02,S03,S04",
+ "argv": [
+  "predict",
+  "--traces",
+  "samples/traces/DEMO-T025.csv",
+  "--format",
+  "csv"
+ ],
+ "exit": 0,
+ "expected": "expected.csv"
+}

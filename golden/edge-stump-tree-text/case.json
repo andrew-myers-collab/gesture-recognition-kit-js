@@ -1,0 +1,19 @@
+{
+ "argv": [
+  "evaluate",
+  "--traces",
+  "samples/traces",
+  "--model",
+  "tree",
+  "--test-subjects",
+  "S06",
+  "--max-depth",
+  "1",
+  "--window",
+  "32",
+  "--hop",
+  "16"
+ ],
+ "exit": 0,
+ "expected": "expected.txt"
+}

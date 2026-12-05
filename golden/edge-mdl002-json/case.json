@@ -1,0 +1,17 @@
+{
+ "argv": [
+  "evaluate",
+  "--traces",
+  "samples/traces",
+  "--model",
+  "knn",
+  "--test-subjects",
+  "S05",
+  "--train-subjects",
+  "S04,S05",
+  "--format",
+  "json"
+ ],
+ "exit": 1,
+ "expected": "expected.json"
+}
