@@ -1,5 +1,7 @@
 # gesture-recognition-kit-js
 
+[![ci](https://github.com/andrew-myers-collab/gesture-recognition-kit-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/gesture-recognition-kit-js/actions/workflows/ci.yml)
+
 Small accelerometer activity classifiers are often built with heavy libraries and checked with one accuracy number, so nobody can see which classes get confused or whether the same person was in both the train and the test set. This kit cuts 3-axis accelerometer traces into fixed windows, computes 22 stated features, trains a k-nearest-neighbor model and a decision tree with Node.js only (no npm packages), and prints a confusion matrix report with per-class metrics. It is a JavaScript port of `gesture-recognition-kit` (Python): same rules, same rule IDs, same numbers on the same data. It is a teaching and prototyping kit. It is not fit for medical, fall-detection, or safety use.
 
 ## Quick start
